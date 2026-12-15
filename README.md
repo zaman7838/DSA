@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/zaman7838/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/zaman7838/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/zaman7838/DSA/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/zaman7838/DSA/tree/master/0053-maximum-subarray) |
 | [0090-subsets-ii](https://github.com/zaman7838/DSA/tree/master/0090-subsets-ii) |
 ## Backtracking
 |  |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/zaman7838/DSA/tree/master/0053-maximum-subarray) |
 | [0131-palindrome-partitioning](https://github.com/zaman7838/DSA/tree/master/0131-palindrome-partitioning) |
 ## Math
 |  |
@@ -65,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/zaman7838/DSA/tree/master/0060-permutation-sequence) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/zaman7838/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
