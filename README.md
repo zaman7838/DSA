@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/zaman7838/DSA/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/zaman7838/DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/zaman7838/DSA/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/zaman7838/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/zaman7838/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0090-subsets-ii](https://github.com/zaman7838/DSA/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/zaman7838/DSA/tree/master/0128-longest-consecutive-sequence) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/zaman7838/DSA/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/zaman7838/DSA/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/zaman7838/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/zaman7838/DSA/tree/master/0073-set-matrix-zeroes) |
 ## Dancing Links
 |  |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/zaman7838/DSA/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/zaman7838/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Union-Find
 |  |
